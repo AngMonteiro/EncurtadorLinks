@@ -1,0 +1,35 @@
+/* ============================
+   Design Tokens — Dark Mode
+   ============================ */
+:root {
+  /* Cores base */
+  --bg-primary:    #0d0d0d;
+  --bg-secondary:  #161616;
+  --bg-input:      #1a1a1a;
+  --bg-hover:      #222222;
+
+  /* Texto */
+  --text-primary:   #f0f0f0;
+  --text-secondary: #a8a8a8;
+  --text-muted:     #5a5a5a;
+
+  /* Bordas */
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  /* Accent — Teal (sem violeta/roxo) */
+  --accent:       #14b8a6;
+  --accent-hover: #0d9488;
+
+  /* Perigo */
+  --danger: #ef4444;
+
+  /* Tipografia */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+
+  /* Espaçamentos (8pt grid) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+}
